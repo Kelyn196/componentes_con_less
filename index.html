@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tarea_componentes</title>
+  <link rel="stylesheet" href="styles/main.less">
+</head>
+
+<body>
+  <header>
+    <div>
+      <h1>NavBar</h1>
+    </div>
+    <div>
+      <nav>
+        <ul>
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contactus">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-panel">
+      <picture>
+        <source srcset="https://picsum.photos/id/700/1300/720" media="(min-width:1025px)" />
+        <source srcset="https://picsum.photos/id/500/1024/640" media="(min-width:720px)" />
+        <img src="https://picsum.photos/id/200/480/480" alt="Hero Panel Image" />
+      </picture>
+    </section>
+
+    <section class="grid-container">
+      <div class="row">
+
+        <div class="col-6 col-md-4 col-lg-8 col-xl-12">
+          <div class="card">
+            <img src="https://picsum.photos/id/13/400/300" alt="img1" />
+            <h3>Carta 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-8 col-xl-12">
+          <div class="card">
+            <img src="https://picsum.photos/id/15/400/300" alt="img2" />
+            <h3>Carta 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-8 col-xl-12">
+          <div class="card">
+            <img src="https://picsum.photos/id/20/400/300" alt="img3" />
+            <h3>Carta 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="half-panel">
+      <div class="half-panel-text">
+        <h2>Half Inverted Panel</h2>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci ea veniam ut repellendus ex tempora omnis
+          libero! Accusamus cum fugit velit ea, reiciendis illo! Harum modi dolores tenetur blanditiis consectetur?
+        </p>
+      </div>
+      <div class="half-panel-img">
+        <img src="https://picsum.photos/id/39/800/600" alt="Panel Image">
+      </div>
+    </section>
+  </main>
+  <footer>Todos los derechos reservados 2026 &copy;</footer>
+</body>
+</html>

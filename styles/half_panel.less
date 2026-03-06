@@ -1,0 +1,29 @@
+.half-panel {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.half-panel-text {
+  flex: 1 1 400px;
+}
+
+.half-panel-img {
+  flex: 1 1 400px;
+}
+
+.half-panel-text h2 {
+  color: @primary-background-color;
+}
+
+.half-panel-img img {
+  width: 100%;
+  border-radius: @border-radius;
+  box-shadow: @box-shadow;
+}
+
+.half-panel.inverted {
+  flex-direction: row-reverse;
+}
